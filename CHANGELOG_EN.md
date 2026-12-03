@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.6.6] - 2026-12-03
+
+> The stability-and-polish release: a full upgrade of the underlying runtime means fewer unexpected quits; search is faster and startup lighter. Wide tables can now wrap or scroll to your preference, documents can open in separate windows for side-by-side writing, and AI assistants can be connected to each vault individually.
+
+### ✨ Features
+
+- **Three Table Layout Modes** — Wide tables no longer have to scroll horizontally: choose "always wrap" (every table fits on screen) or "column-count threshold" (narrow tables wrap, wide ones scroll) under Settings → Editor → Display → Table Layout. Each table adapts independently, and switching takes effect instantly.
+- **Open in New Window** — Right-click a file in the tree or its tab to open it in a separate window for side-by-side reference; vault files show a "switch to main window" entry, and unsaved changes are saved automatically first — nothing gets lost.
+- **Per-Vault AI Connections (MCP)** — When connecting AI assistants like Claude to your vaults, generate credentials and configs for each vault separately — no more switching back and forth; multiple configs pasted into one client no longer overwrite each other.
+- **Command Palette Improvements** — `Ctrl+Shift+P` now shows "Recent Documents" at the top for quick jumping, and matched characters are highlighted.
+
+### 🐛 Fixes
+
+- **Slow Search in Large Vaults** — Fixed searches stalling for over ten seconds in large vaults; search is noticeably faster.
+- **Duplicate Scanning at Startup** — Fixed the vault being scanned again shortly after launch; startup is lighter.
+- **Table Settings Required Reopening** — Fixed table layout changes only applying after closing and reopening the document; they now take effect instantly.
+- **Invisible Code Block Selection** — Fixed selected text being nearly invisible on dark code blocks (#121).
+- **macOS Trackpad Accidental Drags** — Fixed light trackpad touches triggering accidental drags on macOS (#121).
+- **AI Chat Tables Wrapping Early** — Fixed tables in AI chat and snapshot previews still wrapping prematurely on wide screens.
+
+---
+
 ## [1.6.5] - 2026-11-17
 
 > The multi-document workspace release: document tabs arrive — open several documents side by side; single-click opens a lightweight preview tab that promotes to a permanent tab on edit, double-click, pin, drag, or Ctrl+Alt+Enter. The backlinks panel gains an "Unlinked Mentions" view that converts bare name-drops into `[[wikilinks]]` in one click; Lite quick-view mode can now export documents; search learns `path:`/`tag:`/`-negation` operators, and the outline drags whole sections.

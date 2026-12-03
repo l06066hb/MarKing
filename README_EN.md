@@ -10,7 +10,7 @@ English | [简体中文](./README.md)
 
 <br>
 
-![MarKing-v1.6.5](https://img.shields.io/badge/MarKing-v1.6.5-2563eb?style=for-the-badge)
+![MarKing-v1.6.6](https://img.shields.io/badge/MarKing-v1.6.6-2563eb?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-1e293b?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Proprietary-dc2626?style=for-the-badge)
 
