@@ -10,7 +10,7 @@ English | [简体中文](./README.md)
 
 <br>
 
-![MarKing-v1.6.6](https://img.shields.io/badge/MarKing-v1.6.6-2563eb?style=for-the-badge)
+![MarKing-v1.6.7](https://img.shields.io/badge/MarKing-v1.6.7-2563eb?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-1e293b?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Proprietary-dc2626?style=for-the-badge)
 
@@ -24,7 +24,7 @@ English | [简体中文](./README.md)
 MarKing is a desktop Markdown editor focused on native performance and stability.  
 **Local-first, zero tracking, ad-free** — your writing stays on your own device.
 
-> **v1.6.5 — Multi-Document Workspace Release**: document tabs arrive — lightweight preview tabs promote on edit, double-click, pin, or drag, with pinning, close-right, reopen-closed and arrow-key navigation; "Unlinked Mentions" converts bare name-drops into `[[wikilinks]]` in one click; Lite quick-view gains export; search `path:`/`tag:`/`-` operators and outline drag-reorder.
+> **v1.6.7 — The Personalization Release**: custom Western and CJK fonts for editor and preview; a new sidebar appearance panel — four layout presets in one click, folders can wear custom icons, colors, and hand-drawn covers, batch-applied to whole folder trees with undo; icons, covers, and layouts sync across devices, with a system-wide visual polish.
 
 <br>
 

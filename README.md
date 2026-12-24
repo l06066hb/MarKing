@@ -10,7 +10,7 @@
 
 <br>
 
-![MarKing-v1.6.6](https://img.shields.io/badge/MarKing-v1.6.6-2563eb?style=for-the-badge)
+![MarKing-v1.6.7](https://img.shields.io/badge/MarKing-v1.6.7-2563eb?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-1e293b?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Proprietary-dc2626?style=for-the-badge)
 
@@ -24,7 +24,7 @@
 MarKing 是一款桌面端 Markdown 编辑器，注重原生性能与稳定性。  
 **本地优先、零追踪、无广告** — 文字始终保存在你自己的设备上。
 
-> **v1.6.5 — 多文档工作台专版**：新增文档标签页——预览页签单击轻量打开，编辑/双击/固定/拖拽即转正，固定/关右/重开/键导全件套；反向链接「未链接提及」一键转双链；Lite 快速查看支持导出；搜索 `path:`/`tag:`/`-` 算子与大纲拖拽整节重排。
+> **v1.6.7 — 个性化专版**：编辑器与预览的中西文字体均可自定义；侧栏新增「侧栏外观」面板——四款布局预设一键切换，文件夹可换图标、换颜色、配手绘封面，整棵文件夹树批量统一且可撤销；图标、封面与布局跨设备同步，主题视觉体系整体升级。
 
 <br>
 

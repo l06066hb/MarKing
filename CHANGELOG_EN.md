@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.6.7] - 2026-12-24
+
+> The personalization release: pick your own Western and CJK fonts for editor and preview; the sidebar gets a makeover — four layout presets in one click, folders can wear custom icons, colors, and covers, batch-applied to whole folder trees with an undo safety net; the visual system gets a full polish.
+
+### ✨ Features
+
+- **Custom Fonts with CJK Pairing** — Settings → Editor → Typography now offers separate Western and Chinese font fields for both editor and preview: pair a monospace Latin face with your favorite Chinese serif and mixed-script writing finally looks right. Fonts are referenced from your system — nothing to download.
+- **Sidebar Appearance & Layout Presets** — A new "Sidebar look" panel in the file-tree toolbar: four layout presets (Editorial / Library / Gallery / Quiet) switch the sidebar's character in one click; density, counters, and sorting are yours to fine-tune, and layouts can be exported for friends to apply instantly.
+- **Folder Icons & Colors** — Right-click any folder to change its icon: 113 curated line icons (searchable, with smart filename-based suggestions), 64 emojis, or import your own SVG artwork; ten folder colors round it out, and recently used icons stay within reach.
+- **Batch-Apply to Subfolders** — Choose "Include all subfolders" when changing an icon and the whole folder tree adopts the style at once — no more clicking through dozens of folders; undo is available for 8 seconds after applying.
+- **Card Covers** — In card view, folders automatically receive one of twelve hand-drawn paper-texture covers — the same folder name always gets the same cover; "Document covers" and "Folder covers" toggle independently, and you can always pick one manually.
+- **Personalization Travels with You** — Icons, colors, covers, and layouts sync across devices and ride along in backup archives; export your whole icon set as a pack to share with other vaults or friends.
+- **Theme Visual Upgrade** — A system-wide visual polish: controls, focus rings, radii, and layering are more consistent, and neutral themes no longer tint controls.
+- **Attachment Manager Entry** — A direct "Attachment Manager" entry now lives in Settings → Attachment Storage: the feature always existed — now you can actually find it.
+
+### 🐛 Fixes
+
+- **Incomplete Theme at Startup** — Fixed accent-colored controls appearing washed out or nearly invisible at startup (they only recovered after switching themes once); the full theme now applies from the start.
+- **More Reliable Background Tasks** — Fixed background tasks such as automatic sync being throttled to a halt by the system while the window sits in the tray; also fixed silent startup resetting background-running configuration.
+
+---
+
 ## [1.6.6] - 2026-12-03
 
 > The stability-and-polish release: a full upgrade of the underlying runtime means fewer unexpected quits; search is faster and startup lighter. Wide tables can now wrap or scroll to your preference, documents can open in separate windows for side-by-side writing, and AI assistants can be connected to each vault individually.
